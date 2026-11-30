@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "startedAt": "2026-11-30T17:54:16.904Z",
+  "specification": {
+    "path": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\candidate.archify.md",
+    "sha256": "abd112fbfdb56f08f5816c98684714cb8356cc56f263150ce2c4fe4601417992",
+    "bytes": 4201
+  },
+  "artifact": {
+    "path": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\golden-record-gtde.html",
+    "sha256": "60499aa56b2a6550b75c4cec20962550385858e2c8b6f8c7def04566207ba569",
+    "bytes": 922958
+  },
+  "stages": {
+    "browser-check": {
+      "status": "not-run",
+      "execution": "not-requested"
+    },
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\CARREFOUR\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "explainer",
+        "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\candidate.archify.md",
+        "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\golden-record-gtde.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "abd112fbfdb56f08f5816c98684714cb8356cc56f263150ce2c4fe4601417992",
+          "bytes": 4201
+        },
+        "validation": {
+          "checksPassed": 4,
+          "checkCount": 4,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 6185,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\CARREFOUR\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "explainer",
+        "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\candidate.archify.md",
+        "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\golden-record-gtde.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "77f91f29-2f8a-4b77-a659-0e9e6effd168",
+        "ok": true,
+        "command": "deliver",
+        "type": "explainer",
+        "input": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\candidate.archify.md",
+        "output": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\golden-record-gtde.html",
+        "explainer": {
+          "preparedSha256": "bd75d051e77694db7e9f32a8fc3acc846a3e57e4f3067d49ca790c047eb59741",
+          "dependencies": [
+            {
+              "kind": "diagram-spec",
+              "id": "response-mode",
+              "inline": true,
+              "sha256": "af59f36b59aae2f0c9127e77d2784f95ca4aa134f9a13f79dddc0baaa08c2460",
+              "bytes": 1108
+            },
+            {
+              "kind": "diagram-spec",
+              "id": "exam-cycle",
+              "inline": true,
+              "sha256": "1407eb1f3032ea3c169bd166a744d92d33081df06901e70eea73518c5ae167ee",
+              "bytes": 1393
+            }
+          ]
+        },
+        "specification": {
+          "sha256": "abd112fbfdb56f08f5816c98684714cb8356cc56f263150ce2c4fe4601417992",
+          "bytes": 4201
+        },
+        "artifact": {
+          "sha256": "60499aa56b2a6550b75c4cec20962550385858e2c8b6f8c7def04566207ba569",
+          "bytes": 922958
+        },
+        "validation": {
+          "checksPassed": 4,
+          "checkCount": 4,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 3660,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\CARREFOUR\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "check",
+        "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\golden-record-gtde.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\golden-record-gtde.html",
+        "family": "explainer",
+        "artifact": {
+          "sha256": "60499aa56b2a6550b75c4cec20962550385858e2c8b6f8c7def04566207ba569",
+          "bytes": 922958
+        },
+        "checks": [
+          {
+            "name": "explainer_structure",
+            "ok": true,
+            "details": [
+              "63 unique DOM IDs"
+            ]
+          },
+          {
+            "name": "explainer_payload_identity",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "explainer_dependencies",
+            "ok": true,
+            "details": [
+              "2 frozen dependencies"
+            ]
+          },
+          {
+            "name": "explainer_native_diagrams",
+            "ok": true,
+            "details": [
+              "response-mode: pass",
+              "exam-cycle: pass"
+            ]
+          }
+        ],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "issues": [],
+          "nativeDiagrams": [
+            {
+              "id": "response-mode",
+              "receipt": {
+                "ok": true,
+                "file": "C:\\Users\\CARREF~1\\AppData\\Local\\Temp\\archify-explainer-check-mCFARZ\\child.html",
+                "artifact": {
+                  "sha256": "8b18a45b7b1ab8adea8791605ab801421cf30999501fed4aa9bf67440b55b26a",
+                  "bytes": 830531
+                },
+                "checks": [
+                  {
+                    "name": "single_svg",
+                    "ok": true,
+                    "details": [
+                      "found 1 <svg> block(s)"
+                    ]
+                  },
+                  {
+                    "name": "finite_svg",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "orthogonal_arrows",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "label_route_clearance",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_crossings",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_corridors",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "container_border_runs",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "route_rhythm",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "legend_clearance",
+                    "ok": true,
+                    "details": []
+                  }
+                ],
+                "composition": {
+                  "schemaVersion": 1,
+                  "profile": "showcase",
+                  "status": "pass",
+                  "summary": {
+                    "errors": 0,
+                    "warnings": 0
+                  },
+                  "metrics": {
+                    "properCrossings": 0,
+                    "resolvedCrossovers": 0,
+                    "ambiguousCorridors": 0,
+                    "arrowheadCollisions": 0,
+                    "containerBorderRuns": 0,
+                    "labelRouteClearanceIssues": 0,
+                    "labelCanvasOverflowIssues": 0,
+                    "minLabelRouteClearance": 106.3,
+                    "desktopReadabilityIssues": 0,
+                    "viewportHeightIssues": 0,
+                    "minProjectedNodeTextPx": 7.1469740634005765,
+                    "maxBends": 0,
+                    "routesOverSuggestedBends": 0,
+                    "maxStretch": 1,
+                    "routesOverSuggestedStretch": 0,
+                    "minSegmentPx": 32,
+                    "minInteriorSegmentPx": null,
+                    "shortSegmentCount": 0,
+                    "shortEndpointSegmentCount": 0,
+                    "shortInteriorSegmentCount": 0,
+                    "microSegmentCount": 0
+                  },
+                  "suggestedLimits": {
+                    "bendsPerRelationship": 2,
+                    "stretch": 1.35,
+                    "segmentPx": 16,
+                    "microSegmentPx": 8
+                  },
+                  "routeReview": {
+                    "crossings": [],
+                    "detours": []
+                  },
+                  "leadingSpace": {
+                    "measured": false,
+                    "reviewSuggested": false
+                  },
+                  "desktopReadability": {
+                    "budgetBasis": "legacy-930",
+                    "readerContract": "declared-wide-v1",
+                    "availableDiagramWidth": 930,
+                    "actualBudgetPx": 930,
+                    "limit": "legacy",
+                    "requestedTargetPx": null,
+                    "requestedTargetMet": null,
+                    "hardFloorPx": 6,
+                    "hardFloorMet": true,
+                    "minimumOwner": {
+                      "kind": "edge",
+                      "id": "kind-to-exam-1",
+                      "from": "kind",
+                      "to": "exam"
+                    },
+                    "minimumSourceTextPx": 8,
+                    "minimumProjectedTextPx": 7.1469740634005765,
+                    "semanticTextCount": 8
+                  },
+                  "issues": []
+                }
+              }
+            },
+            {
+              "id": "exam-cycle",
+              "receipt": {
+                "ok": true,
+                "file": "C:\\Users\\CARREF~1\\AppData\\Local\\Temp\\archify-explainer-check-HCsIhz\\child.html",
+                "artifact": {
+                  "sha256": "68ed97d4efa3c02510ea2e95e960cb0d5351e06087322262f0c667a42e4a348c",
+                  "bytes": 832008
+                },
+                "checks": [
+                  {
+                    "name": "single_svg",
+                    "ok": true,
+                    "details": [
+                      "found 1 <svg> block(s)"
+                    ]
+                  },
+                  {
+                    "name": "finite_svg",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "orthogonal_arrows",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "label_route_clearance",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_crossings",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_corridors",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "container_border_runs",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "route_rhythm",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "legend_clearance",
+                    "ok": true,
+                    "details": []
+                  }
+                ],
+                "composition": {
+                  "schemaVersion": 1,
+                  "profile": "showcase",
+                  "status": "pass",
+                  "summary": {
+                    "errors": 0,
+                    "warnings": 0
+                  },
+                  "metrics": {
+                    "properCrossings": 0,
+                    "resolvedCrossovers": 0,
+                    "ambiguousCorridors": 0,
+                    "arrowheadCollisions": 0,
+                    "containerBorderRuns": 0,
+                    "labelRouteClearanceIssues": 0,
+                    "labelCanvasOverflowIssues": 0,
+                    "minLabelRouteClearance": null,
+                    "desktopReadabilityIssues": 0,
+                    "viewportHeightIssues": 0,
+                    "minProjectedNodeTextPx": 9.761450381679388,
+                    "maxBends": 0,
+                    "routesOverSuggestedBends": 0,
+                    "maxStretch": 1,
+                    "routesOverSuggestedStretch": 0,
+                    "minSegmentPx": 8,
+                    "minInteriorSegmentPx": null,
+                    "shortSegmentCount": 2,
+                    "shortEndpointSegmentCount": 2,
+                    "shortInteriorSegmentCount": 0,
+                    "microSegmentCount": 0
+                  },
+                  "suggestedLimits": {
+                    "bendsPerRelationship": 2,
+                    "stretch": 1.35,
+                    "segmentPx": 16,
+                    "microSegmentPx": 8
+                  },
+                  "routeReview": {
+                    "crossings": [],
+                    "detours": []
+                  },
+                  "leadingSpace": {
+                    "measured": false,
+                    "reviewSuggested": false
+                  },
+                  "desktopReadability": {
+                    "budgetBasis": "legacy-930",
+                    "readerContract": "declared-wide-v1",
+                    "availableDiagramWidth": 930,
+                    "actualBudgetPx": 930,
+                    "limit": "legacy",
+                    "requestedTargetPx": null,
+                    "requestedTargetMet": null,
+                    "hardFloorPx": 6,
+                    "hardFloorMet": true,
+                    "minimumOwner": {
+                      "kind": "node",
+                      "id": "goal"
+                    },
+                    "minimumSourceTextPx": 11,
+                    "minimumProjectedTextPx": 9.761450381679388,
+                    "semanticTextCount": 7
+                  },
+                  "issues": []
+                }
+              }
+            }
+          ]
+        },
+        "diagnostics": [],
+        "provenance": "current",
+        "deliveryReceiptId": "77f91f29-2f8a-4b77-a659-0e9e6effd168"
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  },
+  "diagnostics": [],
+  "evidence": {
+    "receipt": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\golden-record-gtde.finalize.json",
+    "summaryReceipt": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\golden-record-gtde.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "finishedAt": "2026-11-30T17:54:29.379Z",
+  "durationMs": 12474,
+  "update": {
+    "status": "unavailable",
+    "installedVersion": null,
+    "availableVersion": null,
+    "releaseNotes": null,
+    "checkedAt": null,
+    "source": null,
+    "noticeRequired": false,
+    "noticeText": null,
+    "reason": "timeout"
+  }
+}

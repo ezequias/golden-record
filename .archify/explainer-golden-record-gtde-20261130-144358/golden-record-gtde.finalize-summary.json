@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\candidate.archify.md",
+    "sha256": "abd112fbfdb56f08f5816c98684714cb8356cc56f263150ce2c4fe4601417992",
+    "bytes": 4201
+  },
+  "artifact": {
+    "path": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\golden-record-gtde.html",
+    "sha256": "60499aa56b2a6550b75c4cec20962550385858e2c8b6f8c7def04566207ba569",
+    "bytes": 922958
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\golden-record-gtde.finalize.json",
+    "summaryReceipt": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\golden-record-gtde.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 12474,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

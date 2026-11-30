@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "e7db1ce6-b72b-409b-89d0-501c674a41b5",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "C:\\projects\\golden-record\\.archify\\workflow-golden-record-request-20261130-145609\\candidate.json",
+  "output": "C:\\projects\\golden-record\\.archify\\workflow-golden-record-request-20261130-145609\\golden-record-request.html",
+  "specification": {
+    "sha256": "6497fe578378d8d42883a922ba68fea98d3de3d2665938e8aa64db974830b9a0",
+    "bytes": 41670
+  },
+  "artifact": {
+    "sha256": "7f0ea1fa993def532baf0ad879b28a9a2b524a350f73f168fc89edf3b0f01ca2",
+    "bytes": 868525
+  }
+}

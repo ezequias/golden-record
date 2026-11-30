@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "77f91f29-2f8a-4b77-a659-0e9e6effd168",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\candidate.archify.md",
+  "output": "C:\\projects\\golden-record\\.archify\\explainer-golden-record-gtde-20261130-144358\\golden-record-gtde.html",
+  "specification": {
+    "sha256": "abd112fbfdb56f08f5816c98684714cb8356cc56f263150ce2c4fe4601417992",
+    "bytes": 4201
+  },
+  "artifact": {
+    "sha256": "60499aa56b2a6550b75c4cec20962550385858e2c8b6f8c7def04566207ba569",
+    "bytes": 922958
+  },
+  "explainer": {
+    "preparedSha256": "bd75d051e77694db7e9f32a8fc3acc846a3e57e4f3067d49ca790c047eb59741",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "response-mode",
+        "inline": true,
+        "sha256": "af59f36b59aae2f0c9127e77d2784f95ca4aa134f9a13f79dddc0baaa08c2460",
+        "bytes": 1108
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "exam-cycle",
+        "inline": true,
+        "sha256": "1407eb1f3032ea3c169bd166a744d92d33081df06901e70eea73518c5ae167ee",
+        "bytes": 1393
+      }
+    ]
+  }
+}
