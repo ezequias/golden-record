@@ -21,6 +21,4 @@ Consulte a seção 13 da [skill atual](./skill-golden-record-gtde1.3.md) para as
 
 O diagrama abaixo mostra o caminho do pedido até a resposta final, incluindo os guardrails e o ciclo de reexame.
 
-![Diagrama do fluxo completo da requisição Golden Record + GTDE](./diagrama-golden-record-gtde-do-pedido-resposta-final.png)
-
 <iframe src="https://ezequias.github.io/golden-record/golden-record-request.html" width="100%" height="500px" frameborder="0"></iframe>
